@@ -1,0 +1,7 @@
+displayName=Seed Vault Icon
+author=LootTable
+description=Shows the active Farming Guild contract near the Seed Vault without automating gameplay
+tags=farming,contract,seed,vault,overlay
+version=0.1.0
+plugins=com.loottable.seedvaulticon.SeedVaultIconPlugin
+build=standard
